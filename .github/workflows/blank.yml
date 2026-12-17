@@ -1,3 +1,4 @@
+
 name: QR WhatsApp APK
 
 on:
@@ -21,4 +22,3 @@ jobs:
         with:
           name: QR-WhatsApp-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-        
